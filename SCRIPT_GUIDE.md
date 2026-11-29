@@ -6,7 +6,8 @@ Exemple complet : `videos/001_milon_revolt.json`.
 ## Fond
 - Niche : la motivation par l'exemple de **personnalités** réelles. **Une vidéo sur deux** : une personnalité moderne (sportifs, entrepreneurs, militaires, scientifiques, chefs d'État : Goggins, Ali, Kobe, Edison, Mandela…), puis une figure antique (Marc Aurèle, Sénèque, Épictète, Spartiates, Romains). L'ordre est fixé par `IDEAS.md`. Histoires **vraies** et vérifiables.
 - **Les images doivent montrer le sujet.** `scripts/today.py` donne `subject_tags` et `subject_images` : les images du sujet du jour (photos de la personnalité, ou gravures de l'événement antique).
-  - Accroche, couverture et au moins la moitié des scènes : une image de `subject_images`.
+  - **Personnalité moderne : TOUTES les images (scènes, plans rapides, couverture) sont des photos de cette personne, et rien d'autre.** `today.py` ne propose que ses photos et le montage remplace automatiquement toute autre image.
+  - Sujet antique : accroche, couverture et au moins la moitié des scènes avec une image de `subject_images`.
   - Pour une personnalité moderne : `"tags": [les subject_tags]` sur **chaque** scène, pour que les plans rapides restent sur la personne. Jamais de statue grecque pour illustrer une personnalité moderne.
   - Si `subject_images` est vide : choisir les images de la sélection les plus proches du sujet, et l'écrire dans la notification (« images manquantes pour … ») pour que le propriétaire demande l'ajout.
 - **Crédits photo** : si `credits` (sortie de `today.py`) n'est pas vide pour les images utilisées, ajouter à la fin de la description une ligne « 📷 » avec les auteurs et licences, ex. « 📷 Wikimedia Commons : J. Smith (CC BY-SA 4.0) ». C'est obligatoire pour les licences CC BY et CC BY-SA.

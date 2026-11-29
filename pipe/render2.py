@@ -186,6 +186,7 @@ def build(script, work):
 def plan_shots(scenes, seed, shot_len=0.72, grid=None, allowed=None):
     """Split every image scene into fast sub-shots cut on word starts."""
     rng = random.Random(seed)
+    modern_only = bool(allowed) and all(k in LIB and "modern" in LIB[k][2] for k in allowed)
     recent = []
     moves = ["push", "pull", "panL", "panR", "rise"]
     for sc in scenes:
@@ -203,10 +204,15 @@ def plan_shots(scenes, seed, shot_len=0.72, grid=None, allowed=None):
             c = min(pool_t, key=lambda s: abs(s - target)) if pool_t else target
             if c - cuts[-1] > shot_len * 0.6 and sc["_end"] - c > shot_len * 0.45: cuts.append(c)
         primary = sc.get("img")
+        if modern_only:  # personnalité moderne : ses photos et rien d'autre, quoi qu'écrive le script
+            if primary not in allowed: primary = sc["img"] = rng.choice(sorted(allowed))
+            sc["tags"] = sorted({t for k in allowed for t in LIB[k][2]} - {"modern"})
         tags = set(sc.get("tags") or (LIB[primary][2] if primary in LIB else []))
         pool = [k for k, v in LIB.items() if tags & set(v[2]) and k != primary and not k.endswith("_sil") and k not in EXCLUS
                 and (allowed is None or k in allowed)]
-        if allowed is not None and len(pool) < 2:  # too few in today's selection: widen to the bank
+        if modern_only:
+            pool = [k for k in sorted(allowed) if k != primary] or [primary]
+        elif allowed is not None and len(pool) < 2:  # too few in today's selection: widen to the bank
             pool = [k for k, v in LIB.items() if tags & set(v[2]) and k != primary and not k.endswith("_sil") and k not in EXCLUS]
         for j, c in enumerate(cuts):
             if j == 0 and primary:

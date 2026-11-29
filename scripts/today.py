@@ -31,7 +31,9 @@ m = re.search(r"\{([^}]*)\}\s*$", idea)
 subject = [t.strip() for t in m.group(1).split(",") if t.strip()] if m else []
 idea = idea[:m.start()].strip() if m else idea
 subj_imgs = [k for k in sorted(lib) if k not in exclus and not k.endswith("_sil") and set(lib[k][2]) & set(subject)]
-pool = subj_imgs + [k for k in pool if k not in subj_imgs]
+modern = bool(subj_imgs) and all("modern" in lib[k][2] for k in subj_imgs)
+# Personnalité moderne : UNIQUEMENT ses photos (aucune statue, aucune autre image).
+pool = list(subj_imgs) if modern else subj_imgs + [k for k in pool if k not in subj_imgs]
 by_tag = {}
 for k in pool:
     for t in lib[k][2]: by_tag.setdefault(t, []).append(k)

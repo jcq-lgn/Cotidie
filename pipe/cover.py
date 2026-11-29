@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 S = os.path.dirname(HERE)
+LIB_C = json.load(open(os.path.join(S, "library.json")))
 W, H = 1080, 1920
 ANTON = f"{S}/fonts/anton-latin-400-normal.ttf"
 ICE = (110, 222, 255)
@@ -47,6 +48,9 @@ def wrap(words, font, maxw):
 def make(script, out):
     img = bg()
     key = script.get("cover_img") or next(s["img"] for s in script["scenes"] if s.get("img") and not s["img"].endswith("_sil"))
+    pool = script.get("pool") or []
+    if pool and key not in pool and all("modern" in LIB_C.get(k, [0, 0, []])[2] for k in pool):
+        key = pool[0]  # personnalité moderne : couverture = sa photo
     sub = asset(key)
     # TikTok crops the cover to 3:4 (1080x1440, centred: y 240-1680). Keep everything inside.
     k = min(860 / sub.width, 780 / sub.height)

@@ -29,4 +29,5 @@ Noir bleuté, marbre froid, accent bleu glacé ; fonds `dark` / `light` (marbre)
 - 23/11 : TikTok a boosté la 001 (+284 vues) car jugée « utile » → chaque vidéo finit par une action précise faisable aujourd'hui (voir `SCRIPT_GUIDE.md`).
 - 23/11 : la 001 a été **supprimée** par la modération automatique (lutteurs nus en couverture). Images nues exclues via `library_exclus.json`.
 - 24/11 : une vidéo sur deux = personnalité moderne illustrée par ses vraies photos (Wikimedia, `p_*`, crédits dans `credits.json`), alternée avec l'Antiquité. Étiquettes {sujet} dans `IDEAS.md`.
+- 29/11 : vues tombées à ~250 depuis la suppression de la 001 (avertissement probable). Guide : 20-25 s, nom + visage dès la 1re seconde, hashtags propres au sujet.
 - Leçons : la 1re seconde décide (image forte + accroche écrite dès 0 s), vidéos 30-40 s, relance à mi-vidéo, épingler la question en commentaire.

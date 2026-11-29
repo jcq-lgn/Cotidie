@@ -13,12 +13,14 @@ Exemple complet : `videos/001_milon_revolt.json`.
 - Exactitude : pas de fausse citation ni de chiffre inventé. En cas de doute, formuler « la légende raconte… ».
 - **Vouvoiement**. Phrases courtes, rythmées, qui se terminent par un appel à l'action concret.
 - Structure : accroche choc en 1 phrase (≤ 3 s) → histoire → leçon → application concrète « aujourd'hui… » → chute forte.
-- Longueur : **80 à 110 mots, 30 à 40 s**. Les statistiques des vidéos 001-002 montrent que le visionnage complet chute au-delà de 35-40 s : plus court = plus de vidéos regardées jusqu'au bout.
-- **La 1re seconde décide de tout** (38 % des spectateurs partaient à 0:01 sur la 001) :
-  - 1re scène = l'image la plus forte (visage de statue, regard), jamais une silhouette sombre ;
-  - 1re phrase = un fait choc ou une question, ≤ 8 mots si possible ;
-  - champ `hook` : 4 à 8 mots en MAJUSCULES affichés en haut dès la 1re image (1 mot-clé entre *étoiles*). Par défaut = `cover_title`.
-- **Relance à mi-vidéo** (vers 12-18 s) : une phrase de rupture qui relance l'attention (« Mais le plus fou, c'est… », « Et c'est là que tout bascule. »), avec `hit: true` et un fond `blue`.
+- Longueur : **55 à 70 mots, 20 à 25 s**. Bilan du 29/11 : sur les vidéos 002-008, il ne reste qu'un tiers des spectateurs à 5 s et ils regardent 5 à 8 s en moyenne. Plus court = plus de vidéos vues jusqu'au bout. Pas d'introduction, pas de contexte avant le fait choc.
+- **Les 3 premières secondes décident de tout** :
+  - 1re scène = **le visage du sujet** en gros plan (photo de la personnalité, ou buste/statue pour l'Antiquité), jamais un décor ni une silhouette ;
+  - **personnalité moderne : son NOM écrit dans le `hook` dès la 1re image** (« *MUHAMMAD ALI* DÉTESTAIT S'ENTRAÎNER », « *EDISON* A TOUT PERDU À 67 ANS »). Un visage connu + son nom = reconnaissance immédiate. Jamais de périphrase (« le plus grand boxeur… ») ;
+  - 1re phrase lue = le fait choc lui-même, ≤ 8 mots, avec le nom (« Muhammad Ali détestait s'entraîner. ») ;
+  - **2e phrase (avant 5 s) = la promesse** de ce que le spectateur va gagner à rester (« Mais une phrase l'a fait tenir 20 ans. »), avec `hit: true` ;
+  - champ `hook` : 4 à 8 mots en MAJUSCULES affichés en haut dès la 1re image (1 mot-clé entre *étoiles*, le nom pour une personnalité). Par défaut = `cover_title`.
+- **Relance à mi-vidéo** (vers 10-12 s) : une phrase de rupture qui relance l'attention (« Mais le plus fou, c'est… », « Et c'est là que tout bascule. »), avec `hit: true` et un fond `blue`.
 - Public (statistiques TikTok) : surtout 25-34 ans puis 18-24 ans, France/Belgique/Suisse. Ancrer la leçon dans leur quotidien : travail, procrastination, salle de sport après le boulot, réveil, téléphone, argent, constance.
 - **Contenu « utile » = boost TikTok.** La 001 (Milon) a reçu +284 vues gratuites parce que « les spectateurs l'ont trouvée très utile ». Chaque vidéo doit donc laisser **une action précise, faisable aujourd'hui, en moins de 5 minutes**, formulée comme une consigne (« Ce soir, notez 3 victoires passées. », « Demain, réglez le réveil 15 min plus tôt et levez-vous au 1er son. »). Pas une morale vague (« Soyez discipliné »). Placer cette consigne juste avant la chute, avec `tag` (ex. « À FAIRE ») ou `big`. L'histoire reste le cœur de la vidéo ; la consigne en est la conséquence directe.
 - Fin : terminer sur une phrase qui donne envie de revoir le début (boucle) ; l'écran de fin ne dure qu'1 s.
@@ -29,7 +31,7 @@ Exemple complet : `videos/001_milon_revolt.json`.
  "title": "...", "brand": "COTIDIE",
  "title": "Titre court et accrocheur",
  "description": "voir « Style de la description » ci-dessous",
- "hashtags": ["#stoicisme", "#motivation", "#discipline", "#musculation", "#mindset", "+ 3 à 5 liés au sujet"],
+ "hashtags": ["5 à 7 : voir « Hashtags » ci-dessous"],
  "hook": "4 à 8 mots en MAJUSCULES affichés dès la 1re image, 1 mot-clé entre *étoiles*",
  "cover_title": "4 à 7 mots en MAJUSCULES, 1 mot-clé entre *étoiles* (bleu glacé)",
  "cover_label": "petite ligne en haut (date, époque, nom)",
@@ -39,7 +41,7 @@ Exemple complet : `videos/001_milon_revolt.json`.
  "scenes": [ { "t": "texte lu", ... }, ... ]
 }
 ```
-Champs d'une scène (une scène = un bout de phrase, 14 à 24 scènes par vidéo) :
+Champs d'une scène (une scène = un bout de phrase, 10 à 16 scènes par vidéo) :
 - `t` (obligatoire) : texte lu. `*mots*` = mot-clé bleu glacé, `^mots^` = mot fort en bloc blanc (1 à 2 marquages par scène max).
 - `join: true` : la scène continue la même phrase que la précédente (pas de coupure dans la voix).
 - `img` : image principale (clé de la banque ci-dessous). `tags` : thèmes pour les plans rapides suivants (sinon ceux de l'image).
@@ -53,13 +55,21 @@ Champs d'une scène (une scène = un bout de phrase, 14 à 24 scènes par vidéo
 
 ## Style de la description (validé par le propriétaire)
 Exactement 3 temps, 2 à 3 phrases au total, 25 à 40 mots :
-1. **Accroche** : un fait historique précis et intrigant (époque/chiffre + personnage + promesse), ex. « Il y a 2500 ans, un lutteur grec a découvert le seul secret de la force qui marche encore aujourd'hui. »
+1. **Accroche** : un fait précis et intrigant **avec le nom du personnage en clair** (nom + chiffre/époque + promesse), ex. « Muhammad Ali détestait chaque minute de son entraînement. » ou « Il y a 2500 ans, un lutteur grec a découvert le seul secret de la force qui marche encore aujourd'hui. »
 2. **Chute courte** avec points de suspension, qui révèle le secret sans tout dire, ex. « Juste un veau… et de la constance. »
-3. **Un emoji 🏛️** puis **une question courte au vouvoiement** qui pousse à commenter, ex. « Vous ajoutez quoi aujourd'hui ? »
+3. **Un emoji** (🏛️ pour l'Antiquité ; 🥊 🏀 ⚡ 🔥 etc. adapté au sujet pour une personnalité moderne) puis **une question courte au vouvoiement** qui pousse à commenter, ex. « Vous ajoutez quoi aujourd'hui ? »
    La question renvoie de préférence à l'action donnée dans la vidéo (« Vous commencez ce soir ? », « Quelle est votre 1re victoire ? »).
 
 Modèle de référence (vidéo 001) :
 > Il y a 2500 ans, un lutteur grec a découvert le seul secret de la force qui marche encore aujourd'hui. Juste un veau… et de la constance. 🏛️ Vous ajoutez quoi aujourd'hui ?
+
+## Hashtags (5 à 7, propres au sujet)
+TikTok classe les vidéos d'après leurs mots-clés : les hashtags doivent dire **de qui et de quoi** parle la vidéo.
+- 2 à 3 sur le sujet : le nom (#muhammadali, #edison, #seneque, #sparte) et son domaine (#boxe, #basket, #inventeur, #histoire, #rome).
+- 2 sur le thème de la leçon : #discipline, #motivation, #mental, #reussite, #persévérance.
+- 1 à 2 larges : #developpementpersonnel, #mindset.
+- `#stoicisme` **uniquement** pour un philosophe stoïcien (Marc Aurèle, Sénèque, Épictète). `#musculation` uniquement si la vidéo parle d'entraînement physique.
+- Jamais deux vidéos de suite avec la même liste.
 
 Pas de listes, pas de « Pas d'appli. Pas de coach. » en rafale, pas plus d'un emoji (hors ligne 📷 des crédits), pas de hashtags dans la description (ils vont dans `hashtags`).
 

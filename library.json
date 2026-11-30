@@ -1745,5 +1745,373 @@
    "ronaldo",
    "modern"
   ]
+ ],
+ "p_ali_b0": [
+  "print",
+  1.0,
+  [
+   "ali",
+   "modern"
+  ]
+ ],
+ "p_ali_b2": [
+  "statue",
+  1.0,
+  [
+   "ali",
+   "modern"
+  ]
+ ],
+ "p_ali_b3": [
+  "print",
+  1.0,
+  [
+   "ali",
+   "modern"
+  ]
+ ],
+ "p_ali_b5": [
+  "print",
+  1.0,
+  [
+   "ali",
+   "modern"
+  ]
+ ],
+ "p_arnold_b0": [
+  "print",
+  1.0,
+  [
+   "arnold",
+   "modern"
+  ]
+ ],
+ "p_arnold_b3": [
+  "print",
+  1.0,
+  [
+   "arnold",
+   "modern"
+  ]
+ ],
+ "p_arnold_b4": [
+  "statue",
+  1.0,
+  [
+   "arnold",
+   "modern"
+  ]
+ ],
+ "p_arnold_b6": [
+  "statue",
+  1.0,
+  [
+   "arnold",
+   "modern"
+  ]
+ ],
+ "p_bolt_b0": [
+  "print",
+  1.0,
+  [
+   "bolt",
+   "modern"
+  ]
+ ],
+ "p_bolt_b3": [
+  "print",
+  1.0,
+  [
+   "bolt",
+   "modern"
+  ]
+ ],
+ "p_bolt_b5": [
+  "statue",
+  1.0,
+  [
+   "bolt",
+   "modern"
+  ]
+ ],
+ "p_churchill_b2": [
+  "statue",
+  1.0,
+  [
+   "churchill",
+   "modern"
+  ]
+ ],
+ "p_churchill_b7": [
+  "statue",
+  1.0,
+  [
+   "churchill",
+   "modern"
+  ]
+ ],
+ "p_curie_b0": [
+  "statue",
+  1.0,
+  [
+   "curie",
+   "modern"
+  ]
+ ],
+ "p_curie_b1": [
+  "statue",
+  1.0,
+  [
+   "curie",
+   "modern"
+  ]
+ ],
+ "p_curie_b4": [
+  "print",
+  1.0,
+  [
+   "curie",
+   "modern"
+  ]
+ ],
+ "p_curie_b5": [
+  "print",
+  1.0,
+  [
+   "curie",
+   "modern"
+  ]
+ ],
+ "p_edison_b6": [
+  "print",
+  1.0,
+  [
+   "edison",
+   "modern"
+  ]
+ ],
+ "p_jobs_b0": [
+  "print",
+  1.0,
+  [
+   "jobs",
+   "modern"
+  ]
+ ],
+ "p_jobs_b2": [
+  "statue",
+  1.0,
+  [
+   "jobs",
+   "modern"
+  ]
+ ],
+ "p_jobs_b3": [
+  "print",
+  1.0,
+  [
+   "jobs",
+   "modern"
+  ]
+ ],
+ "p_jobs_b7": [
+  "statue",
+  1.0,
+  [
+   "jobs",
+   "modern"
+  ]
+ ],
+ "p_jordan_b0": [
+  "statue",
+  1.0,
+  [
+   "jordan",
+   "modern"
+  ]
+ ],
+ "p_jordan_b3": [
+  "print",
+  1.0,
+  [
+   "jordan",
+   "modern"
+  ]
+ ],
+ "p_jordan_b4": [
+  "print",
+  1.0,
+  [
+   "jordan",
+   "modern"
+  ]
+ ],
+ "p_kobe_b0": [
+  "statue",
+  1.0,
+  [
+   "kobe",
+   "modern"
+  ]
+ ],
+ "p_kobe_b1": [
+  "print",
+  1.0,
+  [
+   "kobe",
+   "modern"
+  ]
+ ],
+ "p_kobe_b6": [
+  "statue",
+  1.0,
+  [
+   "kobe",
+   "modern"
+  ]
+ ],
+ "p_lincoln_b0": [
+  "statue",
+  1.0,
+  [
+   "lincoln",
+   "modern"
+  ]
+ ],
+ "p_lincoln_b2": [
+  "print",
+  1.0,
+  [
+   "lincoln",
+   "modern"
+  ]
+ ],
+ "p_lincoln_b4": [
+  "statue",
+  1.0,
+  [
+   "lincoln",
+   "modern"
+  ]
+ ],
+ "p_lincoln_b6": [
+  "print",
+  1.0,
+  [
+   "lincoln",
+   "modern"
+  ]
+ ],
+ "p_mandela_b5": [
+  "print",
+  1.0,
+  [
+   "mandela",
+   "modern"
+  ]
+ ],
+ "p_mandela_b6": [
+  "statue",
+  1.0,
+  [
+   "mandela",
+   "modern"
+  ]
+ ],
+ "p_owens_b2": [
+  "statue",
+  1.0,
+  [
+   "owens",
+   "modern"
+  ]
+ ],
+ "p_owens_b4": [
+  "print",
+  1.0,
+  [
+   "owens",
+   "modern"
+  ]
+ ],
+ "p_owens_b7": [
+  "print",
+  1.0,
+  [
+   "owens",
+   "modern"
+  ]
+ ],
+ "p_ronaldo_b1": [
+  "statue",
+  1.0,
+  [
+   "ronaldo",
+   "modern"
+  ]
+ ],
+ "p_ronaldo_b2": [
+  "print",
+  1.0,
+  [
+   "ronaldo",
+   "modern"
+  ]
+ ],
+ "p_ronaldo_b4": [
+  "print",
+  1.0,
+  [
+   "ronaldo",
+   "modern"
+  ]
+ ],
+ "p_roosevelt_b2": [
+  "statue",
+  1.0,
+  [
+   "roosevelt",
+   "modern"
+  ]
+ ],
+ "p_roosevelt_b5": [
+  "print",
+  1.0,
+  [
+   "roosevelt",
+   "modern"
+  ]
+ ],
+ "p_roosevelt_b7": [
+  "statue",
+  1.0,
+  [
+   "roosevelt",
+   "modern"
+  ]
+ ],
+ "p_rowling_b3": [
+  "statue",
+  1.0,
+  [
+   "rowling",
+   "modern"
+  ]
+ ],
+ "p_goggins_b0": [
+  "print",
+  1.0,
+  [
+   "goggins",
+   "modern"
+  ]
+ ],
+ "p_goggins_b1": [
+  "print",
+  1.0,
+  [
+   "goggins",
+   "modern"
+  ]
  ]
 }

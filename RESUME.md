@@ -30,4 +30,5 @@ Noir bleuté, marbre froid, accent bleu glacé ; fonds `dark` / `light` (marbre)
 - 23/11 : la 001 a été **supprimée** par la modération automatique (lutteurs nus en couverture). Images nues exclues via `library_exclus.json`.
 - 24/11 : une vidéo sur deux = personnalité moderne illustrée par ses vraies photos (Wikimedia, `p_*`, crédits dans `credits.json`), alternée avec l'Antiquité. Étiquettes {sujet} dans `IDEAS.md`.
 - 29/11 : vues tombées à ~250 depuis la suppression de la 001 (avertissement probable). Guide : 20-25 s, nom + visage dès la 1re seconde, hashtags propres au sujet.
+- 03/12 : pas de restriction (98-100 % des vues viennent de « Pour toi »), mais les vidéos ne dépassent pas le 1er test (~200 vues) car on perd 2/3 du public en 5 s. Cause trouvée : les consignes de la tâche imposaient encore 30-40 s ; corrigées (20-25 s, nom + visage d'entrée, photos du sujet seulement).
 - Leçons : la 1re seconde décide (image forte + accroche écrite dès 0 s), vidéos 30-40 s, relance à mi-vidéo, épingler la question en commentaire.

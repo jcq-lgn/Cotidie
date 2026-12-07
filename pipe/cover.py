@@ -47,7 +47,7 @@ def wrap(words, font, maxw):
 
 def make(script, out):
     img = bg()
-    key = script.get("cover_img") or next(s["img"] for s in script["scenes"] if s.get("img") and not s["img"].endswith("_sil"))
+    key = script.get("cover_img") or (script.get("imgs") or [None])[0] or next(s["img"] for s in script["scenes"] if s.get("img") and not s["img"].endswith("_sil"))
     pool = script.get("pool") or []
     if pool and key not in pool and all("modern" in LIB_C.get(k, [0, 0, []])[2] for k in pool):
         key = pool[0]  # personnalité moderne : couverture = sa photo

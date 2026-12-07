@@ -26,7 +26,23 @@ Exemple complet : `videos/001_milon_revolt.json`.
 - **Contenu « utile » = boost TikTok.** La 001 (Milon) a reçu +284 vues gratuites parce que « les spectateurs l'ont trouvée très utile ». Chaque vidéo doit donc laisser **une action précise, faisable aujourd'hui, en moins de 5 minutes**, formulée comme une consigne (« Ce soir, notez 3 victoires passées. », « Demain, réglez le réveil 15 min plus tôt et levez-vous au 1er son. »). Pas une morale vague (« Soyez discipliné »). Placer cette consigne juste avant la chute, avec `tag` (ex. « À FAIRE ») ou `big`. L'histoire reste le cœur de la vidéo ; la consigne en est la conséquence directe.
 - Fin : terminer sur une phrase qui donne envie de revoir le début (boucle) ; l'écran de fin ne dure qu'1 s.
 
-## Format JSON
+## Format « citation » (8 à 10 s, sans voix) — `"format": "citation"`
+Rendu par `pipe/quote.py` : visage du sujet, son nom en haut dès la 1re image, une phrase qui tombe mot par mot sur la musique (intégrée), puis 1 à 2 autres photos.
+```json
+{"format": "citation", "name": "Muhammad Ali", "label": "Boxeur · 1942-2016",
+ "quote": "Ne lâche pas. Souffre maintenant, et vis le reste de ta vie en *champion*.",
+ "imgs": ["p_ali_0", "p_ali_b2", "p_ali_2"], "duration": 9,
+ "title": "…", "description": "…", "hashtags": ["…"], "cover_title": "…", "cover_label": "…", "cover_img": "p_ali_0", "pool": ["…"]}
+```
+- `quote` : 6 à 16 mots, 1 mot-clé entre *étoiles*. **Une vraie citation, bien attestée** (traduction française fidèle) ; à défaut, **pas de guillemets** : une phrase factuelle choc sur la personne (« Recalé au lycée. Six titres NBA. »). Jamais de citation inventée ou douteuse.
+- `name` : le nom tel qu'on le connaît ; `label` : domaine · dates (« Boxeur · 1942-2016 »).
+- `imgs` : 2 à 3 images de `subject_images` (personnalité moderne : uniquement ses photos), la plus forte (visage de face) en premier.
+- `duration` : 8 à 10 (9 par défaut).
+- Description et hashtags : mêmes règles que le format narré.
+
+## Format narré — JSON
+Pas de champ `"music"` : le montage intègre automatiquement la musique hard tek générée (aucun son à ajouter dans TikTok, aucun droit d'auteur).
+
 ```json
 {
  "title": "...", "brand": "COTIDIE",
@@ -37,7 +53,6 @@ Exemple complet : `videos/001_milon_revolt.json`.
  "cover_title": "4 à 7 mots en MAJUSCULES, 1 mot-clé entre *étoiles* (bleu glacé)",
  "cover_label": "petite ligne en haut (date, époque, nom)",
  "cover_img": "clé de l'image la plus forte de la banque pour la couverture",
- "music": {"file": "music/revolt/music.wav", "beats": "music/revolt/beats.json", "offset": 0.51},
  "pool": ["... recopier la liste pool de scripts/today.py ..."],
  "scenes": [ { "t": "texte lu", ... }, ... ]
 }
